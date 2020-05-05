@@ -1,1 +1,2 @@
-Welcome to the MineflowExamples wiki!
+## 作成例
+- [JoinMessage](https://github.com/aieuo/MineflowExamples/wiki/JoinMessage)
